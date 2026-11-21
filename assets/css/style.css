@@ -1,0 +1,148 @@
+/* 
+ * ASNEL Logistiek - Custom Stylesheet
+ */
+
+:root {
+  --asnel-navy: #0b2545;
+  --asnel-navy-light: #133a6b;
+  --asnel-navy-dark: #061527;
+  --asnel-orange: #f36c21;
+  --asnel-orange-hover: #e05810;
+  --asnel-orange-soft: #fff3ec;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f36c21;
+}
+
+/* Hero gradient grid overlay */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(11, 37, 69, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 37, 69, 0.05) 1px, transparent 1px);
+}
+
+.bg-dark-grid-pattern {
+  background-size: 36px 36px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+}
+
+/* Brand glow effects */
+.glow-orange {
+  box-shadow: 0 10px 30px -10px rgba(243, 108, 33, 0.4);
+}
+
+.glow-navy {
+  box-shadow: 0 15px 35px -10px rgba(11, 37, 69, 0.3);
+}
+
+/* Radar pulse for live status */
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(243, 108, 33, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px rgba(243, 108, 33, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(243, 108, 33, 0);
+  }
+}
+
+.radar-live {
+  animation: radar-pulse 2s infinite;
+}
+
+/* Custom transitions */
+.transition-card {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.transition-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Gradient accents */
+.text-gradient-orange {
+  background: linear-gradient(135deg, #f36c21 0%, #ff8c42 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ==========================================================
+   RTL & Arabic Typography Support
+   ========================================================== */
+[dir="rtl"] {
+  font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  text-align: right;
+}
+
+[dir="rtl"] .tracking-timeline-line {
+  left: auto !important;
+  right: 1rem !important;
+}
+
+[dir="rtl"] .tracking-step-circle {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+
+/* Adjust icon margins in RTL */
+[dir="rtl"] svg.mr-2,
+[dir="rtl"] .mr-2 {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+[dir="rtl"] svg.mr-3,
+[dir="rtl"] .mr-3 {
+  margin-right: 0 !important;
+  margin-left: 0.75rem !important;
+}
+
+[dir="rtl"] svg.mr-4,
+[dir="rtl"] .mr-4 {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+
+[dir="rtl"] svg.-ml-1 {
+  margin-left: 0 !important;
+  margin-right: -0.25rem !important;
+}
+
+/* Align text and inputs smoothly in RTL */
+[dir="rtl"] input,
+[dir="rtl"] select,
+[dir="rtl"] textarea {
+  text-align: right;
+}
+
+/* Keep phone numbers LTR for clean readability */
+[dir="rtl"] a[href^="tel:"] {
+  direction: ltr;
+  display: inline-flex;
+}
