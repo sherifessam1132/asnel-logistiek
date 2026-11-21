@@ -41,8 +41,8 @@
   <!-- ========================================================
        TOP BAR (Contact Info & Language Switcher)
        ======================================================== -->
-  <div class="bg-asnel-navy-dark text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+  <div class="bg-asnel-navy-dark text-slate-300 text-xs py-2 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
       <div class="flex items-center gap-4 flex-wrap justify-center sm:justify-start">
         <span class="flex items-center gap-1.5 text-slate-400">
           <svg class="w-3.5 h-3.5 text-asnel-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
@@ -60,7 +60,7 @@
         </a>
 
         <!-- Language Switcher Pill -->
-        <div class="inline-flex rounded-md p-0.5 bg-slate-800 text-[11px] font-bold">
+        <div class="inline-flex rounded-md p-0.5 bg-slate-800 text-xs font-bold">
           <button type="button" class="lang-toggle-btn lang-btn-nl px-2.5 py-0.5 rounded transition" data-lang="nl">
             🇳🇱 NL
           </button>
@@ -83,20 +83,20 @@
       <div class="flex justify-between items-center h-20">
         
         <!-- Brand Logo & Name -->
-        <a href="#home" class="flex items-center gap-3.5 group">
-          <img src="./assets/images/logo.jpg" alt="ASNEL Logistiek Logo" class="h-14 w-14 object-contain rounded-full shadow-sm border border-slate-100 group-hover:scale-105 transition-transform duration-300">
+        <a href="#home" class="flex items-center gap-2.5 group shrink-0">
+          <img src="./assets/images/logo.jpg" alt="ASNEL Logistiek Logo" class="h-12 w-12 object-contain rounded-full shadow-sm border border-slate-100 group-hover:scale-105 transition-transform duration-300">
           <div>
-            <span class="block text-xl font-extrabold tracking-tight text-asnel-navy group-hover:text-asnel-orange transition">
+            <span class="block text-lg font-extrabold tracking-tight text-asnel-navy whitespace-nowrap group-hover:text-asnel-orange transition">
               ASNEL <span class="text-asnel-orange font-normal">LOGISTIEK</span>
             </span>
-            <span class="block text-[11px] tracking-wider text-slate-500 uppercase font-semibold">
+            <span class="block text-[10px] tracking-wider text-slate-500 uppercase font-semibold whitespace-nowrap">
               Koerier & Transport • Utrecht
             </span>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
-        <div class="hidden xl:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <div class="hidden xl:flex items-center flex-1 justify-center gap-3 2xl:gap-5 text-[13px] font-semibold text-slate-700 whitespace-nowrap mx-4">
           <a href="#home" class="hover:text-asnel-orange transition py-2" data-i18n="nav_home">Home</a>
           <a href="#services" class="hover:text-asnel-orange transition py-2" data-i18n="nav_services">Diensten</a>
           <a href="#calculator" class="hover:text-asnel-orange transition py-2" data-i18n="nav_calculator">Tarieven Calculator</a>
@@ -108,8 +108,8 @@
         </div>
 
         <!-- Right Action Button -->
-        <div class="hidden lg:flex items-center gap-3">
-          <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold rounded-xl text-white bg-asnel-orange hover:bg-asnel-orange-hover shadow-md hover:shadow-lg transition-all duration-200 transform hover:-translate-y-0.5">
+        <div class="hidden lg:flex items-center gap-3 shrink-0 whitespace-nowrap">
+          <a href="#contact" class="inline-flex items-center justify-center px-4 py-2.5 text-[13px] font-bold rounded-xl text-white bg-asnel-orange hover:bg-asnel-orange-hover shadow-md hover:shadow-lg transition-all duration-200 transform hover:-translate-y-0.5">
             <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
             <span data-i18n="btn_get_quote">Offerte Aanvragen</span>
           </a>
@@ -117,8 +117,9 @@
 
         <!-- Mobile Menu Hamburger -->
         <div class="flex xl:hidden items-center">
-          <button id="mobile-menu-btn" type="button" class="p-2 rounded-lg text-slate-600 hover:text-asnel-navy hover:bg-slate-100 focus:outline-none" aria-label="Menu openen">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          <button id="mobile-menu-btn" type="button" class="p-2 rounded-lg text-slate-600 hover:text-asnel-navy hover:bg-slate-100 focus:outline-none" aria-label="Menu openen" aria-expanded="false" aria-controls="mobile-menu">
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
           </button>
         </div>
 
@@ -126,7 +127,7 @@
     </div>
 
     <!-- Mobile Dropdown Navigation -->
-    <div id="mobile-menu" class="hidden xl:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
+    <div id="mobile-menu" class="hidden xl:hidden absolute left-0 right-0 top-full z-50 bg-white border-t border-slate-200 px-4 sm:px-6 pt-4 pb-10 space-y-1 overflow-y-auto overscroll-contain" style="height: calc(100dvh - 5rem)">
       <!-- Mobile Language Switcher Bar -->
       <div class="flex items-center justify-between pb-3 mb-2 border-b border-slate-100">
         <span class="text-xs font-bold text-slate-500">Taal / Language / اللغة:</span>
@@ -136,16 +137,16 @@
           <button type="button" class="lang-toggle-btn lang-btn-ar px-2.5 py-1 rounded transition" data-lang="ar">🇸🇦 AR</button>
         </div>
       </div>
-      <a href="#home" class="block px-3 py-2 rounded-md font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50" data-i18n="nav_home">Home</a>
-      <a href="#services" class="block px-3 py-2 rounded-md font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50" data-i18n="nav_services">Diensten</a>
-      <a href="#calculator" class="block px-3 py-2 rounded-md font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50" data-i18n="nav_calculator">Tarieven Calculator</a>
-      <a href="#utrecht-hub" class="block px-3 py-2 rounded-md font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50" data-i18n="nav_coverage">Utrecht Hub</a>
-      <a href="#why-us" class="block px-3 py-2 rounded-md font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50" data-i18n="nav_why_us">Waarom ASNEL</a>
-      <a href="#about" class="block px-3 py-2 rounded-md font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50" data-i18n="nav_about">Over Ons</a>
-      <a href="#careers" class="block px-3 py-2 rounded-md font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50" data-i18n="nav_careers">Werken bij ons</a>
-      <a href="#contact" class="block px-3 py-2 rounded-md font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50" data-i18n="nav_contact">Contact</a>
-      <div class="pt-2">
-        <a href="#contact" class="w-full text-center block px-4 py-3 font-bold rounded-xl text-white bg-asnel-orange hover:bg-asnel-orange-hover" data-i18n="btn_get_quote">Offerte Aanvragen</a>
+      <a href="#home" class="block px-3 py-3.5 rounded-xl text-base font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50 border-b border-slate-100" data-i18n="nav_home">Home</a>
+      <a href="#services" class="block px-3 py-3.5 rounded-xl text-base font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50 border-b border-slate-100" data-i18n="nav_services">Diensten</a>
+      <a href="#calculator" class="block px-3 py-3.5 rounded-xl text-base font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50 border-b border-slate-100" data-i18n="nav_calculator">Tarieven Calculator</a>
+      <a href="#utrecht-hub" class="block px-3 py-3.5 rounded-xl text-base font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50 border-b border-slate-100" data-i18n="nav_coverage">Utrecht Hub</a>
+      <a href="#why-us" class="block px-3 py-3.5 rounded-xl text-base font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50 border-b border-slate-100" data-i18n="nav_why_us">Waarom ASNEL</a>
+      <a href="#about" class="block px-3 py-3.5 rounded-xl text-base font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50 border-b border-slate-100" data-i18n="nav_about">Over Ons</a>
+      <a href="#careers" class="block px-3 py-3.5 rounded-xl text-base font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50 border-b border-slate-100" data-i18n="nav_careers">Werken bij ons</a>
+      <a href="#contact" class="block px-3 py-3.5 rounded-xl text-base font-semibold text-slate-700 hover:text-asnel-orange hover:bg-slate-50 border-b border-slate-100" data-i18n="nav_contact">Contact</a>
+      <div class="pt-6">
+        <a href="#contact" class="w-full text-center block px-4 py-3.5 text-base font-bold rounded-xl text-white bg-asnel-orange hover:bg-asnel-orange-hover" data-i18n="btn_get_quote">Offerte Aanvragen</a>
       </div>
     </div>
   </nav>
@@ -167,13 +168,13 @@
           </div>
 
           <!-- Main Headlines -->
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-asnel-navy tracking-tight leading-[1.15]">
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-asnel-navy tracking-tight leading-[1.15]">
             <span data-i18n="hero_title_1">Uw Zending Snel & Zorgeloos Bezorgd.</span><br>
             <span class="text-gradient-orange" data-i18n="hero_title_2">Vandaag Nog.</span>
           </h1>
 
           <!-- Subtitle -->
-          <p class="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal" data-i18n="hero_subtitle">
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal" data-i18n="hero_subtitle">
             ASNEL Logistiek is uw persoonlijke en betrouwbare partner voor spoedritten, B2B distributie en maatwerk logistiek vanuit Utrecht. In onze Soft Launch staat 100% tevredenheid van onze klanten centraal.
           </p>
 
@@ -214,7 +215,7 @@
         <!-- Right Hero Interactive Card -->
         <div class="lg:col-span-5">
           <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-100 relative">
-            <div class="absolute -top-3.5 right-6 px-3 py-1 bg-asnel-navy text-white text-[11px] font-bold rounded-full tracking-wider uppercase">
+            <div class="absolute -top-3.5 right-6 px-3 py-1 bg-asnel-navy text-white text-xs font-bold rounded-full tracking-wider uppercase">
               🚀 Soft Launch Hub
             </div>
 
@@ -229,7 +230,7 @@
             <!-- Hero Quick Calculator Form -->
             <form id="hero-quick-calc-form" class="space-y-4">
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="quick_calc_origin">Vertrek (bijv. Utrecht)</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="quick_calc_origin">Vertrek (bijv. Utrecht)</label>
                 <div class="relative">
                   <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
                     <svg class="w-4 h-4 text-asnel-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path></svg>
@@ -239,7 +240,7 @@
               </div>
 
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="quick_calc_dest">Bestemming (bijv. Amsterdam)</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="quick_calc_dest">Bestemming (bijv. Amsterdam)</label>
                 <div class="relative">
                   <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
                     <svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
@@ -249,7 +250,7 @@
               </div>
 
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="quick_calc_service">Type Dienst</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="quick_calc_service">Type Dienst</label>
                 <select id="hero-calc-service" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange focus:bg-white outline-none">
                   <option value="express" selected data-i18n="calc_opt_express">Spoedkoerier (Directe rit A->B)</option>
                   <option value="sameday" data-i18n="calc_opt_sameday">Same-Day (Dezelfde dag geleverd)</option>
@@ -306,7 +307,7 @@
               <span data-i18n="banner_tag">Officiële Soft Launch</span>
             </div>
             
-            <h3 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight" data-i18n="banner_title">
+            <h3 class="text-xl sm:text-2xl font-bold text-white tracking-tight leading-tight" data-i18n="banner_title">
               Persoonlijke & Betrouwbare Bezorging. Aan Uw Voordeur.
             </h3>
 
@@ -387,7 +388,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="section_services_tag">
           Wat Wij Doen
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy mt-4 tracking-tight" data-i18n="section_services_title">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy mt-4 tracking-tight" data-i18n="section_services_title">
           Onze Gespecialiseerde Diensten
         </h2>
         <p class="text-base text-slate-600 mt-3 leading-relaxed" data-i18n="section_services_desc">
@@ -404,7 +405,7 @@
             <div class="w-14 h-14 rounded-2xl bg-orange-100 text-asnel-orange flex items-center justify-center mb-6">
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
             </div>
-            <h3 class="text-xl font-extrabold text-asnel-navy tracking-tight" data-i18n="service_1_title">Spoedleveringen & Directe Koerier</h3>
+            <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="service_1_title">Spoedleveringen & Directe Koerier</h3>
             <p class="text-xs font-bold text-asnel-orange mt-1 uppercase tracking-wider" data-i18n="service_1_sub">Directe A-naar-B levering zonder tussenstops</p>
             <p class="text-sm text-slate-600 mt-4 leading-relaxed" data-i18n="service_1_desc">
               Wanneer elke minuut telt. Onze koerier haalt uw zending binnen 45 minuten op in Utrecht en rijdt direct zonder tussenstops door naar de ontvanger in Nederland of Europa.
@@ -429,7 +430,7 @@
             <div class="w-14 h-14 rounded-2xl bg-blue-50 text-asnel-navy flex items-center justify-center mb-6">
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
             </div>
-            <h3 class="text-xl font-extrabold text-asnel-navy tracking-tight" data-i18n="service_2_title">Transport & Distributie</h3>
+            <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="service_2_title">Transport & Distributie</h3>
             <p class="text-xs font-bold text-asnel-navy-light mt-1 uppercase tracking-wider" data-i18n="service_2_sub">Betrouwbare zakelijke vaste ritten & goederenvervoer</p>
             <p class="text-sm text-slate-600 mt-4 leading-relaxed" data-i18n="service_2_desc">
               Gestructureerde distributie voor retail, groothandels en e-commerce. Van dagelijkse vaste routes tot palletvervoer met laadklep.
@@ -454,7 +455,7 @@
             <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mb-6">
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
             </div>
-            <h3 class="text-xl font-extrabold text-asnel-navy tracking-tight" data-i18n="service_3_title">Deur-tot-Deur Service</h3>
+            <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="service_3_title">Deur-tot-Deur Service</h3>
             <p class="text-xs font-bold text-amber-600 mt-1 uppercase tracking-wider" data-i18n="service_3_sub">Persoonlijke, veilige en discrete afhandeling</p>
             <p class="text-sm text-slate-600 mt-4 leading-relaxed" data-i18n="service_3_desc">
               Van belangrijke notariële akten en medische monsters tot exclusieve elektronica en consumentengoederen. Met uiterste zorg van deur tot deur bezorgd.
@@ -479,7 +480,7 @@
             <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-6">
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
             </div>
-            <h3 class="text-xl font-extrabold text-asnel-navy tracking-tight" data-i18n="service_4_title">Logistieke Oplossingen op Maat</h3>
+            <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="service_4_title">Logistieke Oplossingen op Maat</h3>
             <p class="text-xs font-bold text-emerald-600 mt-1 uppercase tracking-wider" data-i18n="service_4_sub">Flexibele capaciteit afgestemd op uw onderneming</p>
             <p class="text-sm text-slate-600 mt-4 leading-relaxed" data-i18n="service_4_desc">
               Heeft u tijdelijke vervanging nodig van uw eigen bestelwagen, seizoensgebonden pieken (bijv. Black Friday / feestdagen) of een dedicated bestelwagen met chauffeur?
@@ -514,7 +515,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="calc_tag">
           Transparante Kosten
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy mt-4 tracking-tight" data-i18n="calc_title">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy mt-4 tracking-tight" data-i18n="calc_title">
           Bereken Direct Uw Ritprijs
         </h2>
         <p class="text-base text-slate-600 mt-3 leading-relaxed" data-i18n="calc_subtitle">
@@ -531,7 +532,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <!-- Origin Input -->
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" data-i18n="calc_from_label">
+                <label class="block text-sm font-semibold text-slate-700 mb-2" data-i18n="calc_from_label">
                   Ophaallocatie (Stad of Postcode)
                 </label>
                 <div class="relative">
@@ -544,7 +545,7 @@
 
               <!-- Destination Input -->
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" data-i18n="calc_to_label">
+                <label class="block text-sm font-semibold text-slate-700 mb-2" data-i18n="calc_to_label">
                   Afleverlocatie (Stad of Postcode)
                 </label>
                 <div class="relative">
@@ -573,7 +574,7 @@
 
             <!-- Service Level -->
             <div>
-              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" data-i18n="calc_service_type">Type Service</label>
+              <label class="block text-sm font-semibold text-slate-700 mb-2" data-i18n="calc_service_type">Type Service</label>
               <select id="calc-service" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
                 <option value="express" selected data-i18n="calc_opt_express">Spoedkoerier (Directe rit A->B)</option>
                 <option value="sameday" data-i18n="calc_opt_sameday">Same-Day (Dezelfde dag geleverd)</option>
@@ -584,34 +585,34 @@
 
             <!-- Cargo size -->
             <div>
-              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" data-i18n="calc_cargo_label">Omvang van de zending</label>
+              <label class="block text-sm font-semibold text-slate-700 mb-2" data-i18n="calc_cargo_label">Omvang van de zending</label>
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                 <label class="cursor-pointer">
                   <input type="radio" name="cargo-size" value="document" class="peer sr-only" onchange="document.getElementById('calc-cargo').value='document'; window.runCalculation();">
                   <div class="p-3 text-center rounded-xl border border-slate-200 bg-white peer-checked:border-asnel-orange peer-checked:bg-orange-50/50 peer-checked:text-asnel-orange transition">
                     <div class="text-xs font-bold">Document</div>
-                    <div class="text-[10px] text-slate-400">&lt; 1 kg</div>
+                    <div class="text-xs text-slate-400">&lt; 1 kg</div>
                   </div>
                 </label>
                 <label class="cursor-pointer">
                   <input type="radio" name="cargo-size" value="small" checked class="peer sr-only" onchange="document.getElementById('calc-cargo').value='small'; window.runCalculation();">
                   <div class="p-3 text-center rounded-xl border border-slate-200 bg-white peer-checked:border-asnel-orange peer-checked:bg-orange-50/50 peer-checked:text-asnel-orange transition">
                     <div class="text-xs font-bold">Klein Pakket</div>
-                    <div class="text-[10px] text-slate-400">&lt; 10 kg</div>
+                    <div class="text-xs text-slate-400">&lt; 10 kg</div>
                   </div>
                 </label>
                 <label class="cursor-pointer">
                   <input type="radio" name="cargo-size" value="medium" class="peer sr-only" onchange="document.getElementById('calc-cargo').value='medium'; window.runCalculation();">
                   <div class="p-3 text-center rounded-xl border border-slate-200 bg-white peer-checked:border-asnel-orange peer-checked:bg-orange-50/50 peer-checked:text-asnel-orange transition">
                     <div class="text-xs font-bold">Middelgroot</div>
-                    <div class="text-[10px] text-slate-400">&lt; 30 kg</div>
+                    <div class="text-xs text-slate-400">&lt; 30 kg</div>
                   </div>
                 </label>
                 <label class="cursor-pointer">
                   <input type="radio" name="cargo-size" value="pallet" class="peer sr-only" onchange="document.getElementById('calc-cargo').value='pallet'; window.runCalculation();">
                   <div class="p-3 text-center rounded-xl border border-slate-200 bg-white peer-checked:border-asnel-orange peer-checked:bg-orange-50/50 peer-checked:text-asnel-orange transition">
                     <div class="text-xs font-bold">Pallet</div>
-                    <div class="text-[10px] text-slate-400">&lt; 500 kg</div>
+                    <div class="text-xs text-slate-400">&lt; 500 kg</div>
                   </div>
                 </label>
               </div>
@@ -629,16 +630,16 @@
             <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange block mb-1" data-i18n="calc_result_title">
               Geschatte Ritindicatie
             </span>
-            <h3 class="text-2xl font-extrabold tracking-tight">ASNEL Tariefoverzicht</h3>
+            <h3 class="text-xl font-bold tracking-tight">ASNEL Tariefoverzicht</h3>
 
             <!-- Metrics -->
             <div class="grid grid-cols-2 gap-4 my-6 bg-slate-800/80 p-4 rounded-2xl border border-slate-700">
               <div>
-                <span class="text-[11px] text-slate-400 uppercase tracking-wider block font-semibold" data-i18n="calc_dist_label">Geschatte Afstand:</span>
+                <span class="text-xs text-slate-400 uppercase tracking-wider block font-semibold" data-i18n="calc_dist_label">Geschatte Afstand:</span>
                 <span id="res-distance" class="text-xl font-extrabold text-white">40 km</span>
               </div>
               <div>
-                <span class="text-[11px] text-slate-400 uppercase tracking-wider block font-semibold" data-i18n="calc_time_label">Verwachte Reistijd:</span>
+                <span class="text-xs text-slate-400 uppercase tracking-wider block font-semibold" data-i18n="calc_time_label">Verwachte Reistijd:</span>
                 <span id="res-time" class="text-xl font-extrabold text-asnel-orange">ca. 35 min</span>
               </div>
             </div>
@@ -659,12 +660,12 @@
             <div class="mb-6">
               <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold block" data-i18n="calc_total_label">Totaal Indicatie (excl. BTW):</span>
               <div class="flex items-baseline gap-2 mt-1">
-                <span id="res-total" class="text-4xl font-extrabold text-asnel-orange">€ 95.27</span>
+                <span id="res-total" class="text-3xl font-extrabold text-asnel-orange">€ 95.27</span>
               </div>
               <div id="res-total-vat" class="text-xs text-slate-400 mt-1">€ 115.28 incl. 21% BTW</div>
             </div>
 
-            <p class="text-[11px] text-slate-400 leading-relaxed mb-6" data-i18n="calc_vat_note">
+            <p class="text-xs text-slate-400 leading-relaxed mb-6" data-i18n="calc_vat_note">
               Alle tarieven zijn excl. 21% BTW. Inclusief AVC/CMR transportverzekering.
             </p>
 
@@ -692,7 +693,7 @@
           <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="utrecht_tag">
             Centrale Ligging in Nederland
           </span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy tracking-tight" data-i18n="utrecht_title">
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy tracking-tight" data-i18n="utrecht_title">
             Waarom Utrecht Onze Kracht Is
           </h2>
           <p class="text-base text-slate-600 leading-relaxed font-normal" data-i18n="utrecht_desc">
@@ -734,7 +735,7 @@
         <!-- Stylized Netherlands Crossroads Visual -->
         <div class="lg:col-span-6 bg-gradient-to-tr from-asnel-navy to-slate-900 rounded-3xl p-8 text-white relative shadow-2xl overflow-hidden">
           <div class="text-xs font-bold uppercase tracking-wider text-asnel-orange mb-2">Strategisch Knooppunt</div>
-          <h3 class="text-2xl font-extrabold mb-6">Utrecht Hub Dekking</h3>
+          <h3 class="text-xl font-bold mb-6">Utrecht Hub Dekking</h3>
 
           <!-- Visual Map Diagram -->
           <div class="relative h-80 w-full bg-slate-800/60 rounded-2xl p-6 border border-slate-700 flex flex-col justify-between">
@@ -772,7 +773,7 @@
             </div>
 
             <!-- Motorway Badges in corner -->
-            <div class="absolute bottom-3 left-4 flex gap-1.5 text-[10px] font-black text-white">
+            <div class="absolute bottom-3 left-4 flex gap-1.5 text-xs font-black text-white">
               <span class="bg-red-600 px-1.5 py-0.5 rounded">A2</span>
               <span class="bg-red-600 px-1.5 py-0.5 rounded">A12</span>
               <span class="bg-red-600 px-1.5 py-0.5 rounded">A27</span>
@@ -780,7 +781,7 @@
             </div>
           </div>
 
-          <p class="text-xs text-slate-400 mt-6 leading-relaxed">
+          <p class="text-sm text-slate-400 mt-6 leading-relaxed">
             Met directe oprijlanen naar alle vier de hoofdslagaders van Nederland zijn vertragingen geminimaliseerd en is maximale flexibiliteit gegarandeerd.
           </p>
         </div>
@@ -800,7 +801,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="why_tag">
           Onze Belofte
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy mt-4 tracking-tight" data-i18n="why_title">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy mt-4 tracking-tight" data-i18n="why_title">
           Waarom Bedrijven Kiezen Voor ASNEL Logistiek
         </h2>
         <p class="text-base text-slate-600 mt-3 leading-relaxed" data-i18n="why_subtitle">
@@ -815,8 +816,8 @@
           <div class="w-12 h-12 rounded-xl bg-orange-50 text-asnel-orange flex items-center justify-center font-black text-lg mb-4">
             01
           </div>
-          <h3 class="text-lg font-extrabold text-asnel-navy tracking-tight" data-i18n="why_1_title">Op tijd leveren</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed" data-i18n="why_1_desc">
+          <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="why_1_title">Op tijd leveren</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="why_1_desc">
             Tijd is kostbaar. Wij garanderen punctuele ophaling en tijdige bezorging, ondersteund door real-time GPS monitoring en ervaren chauffeurs.
           </p>
         </div>
@@ -826,8 +827,8 @@
           <div class="w-12 h-12 rounded-xl bg-blue-50 text-asnel-navy flex items-center justify-center font-black text-lg mb-4">
             02
           </div>
-          <h3 class="text-lg font-extrabold text-asnel-navy tracking-tight" data-i18n="why_2_title">Flexibele & op maat oplossingen</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed" data-i18n="why_2_desc">
+          <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="why_2_title">Flexibele & op maat oplossingen</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="why_2_desc">
             Geen zending is hetzelfde. Wij denken proactief met u mee en stemmen voertuig, tijdvak en handeling exact af op uw specifieke behoeften.
           </p>
         </div>
@@ -837,8 +838,8 @@
           <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-black text-lg mb-4">
             03
           </div>
-          <h3 class="text-lg font-extrabold text-asnel-navy tracking-tight" data-i18n="why_3_title">Concurrerende tarieven</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed" data-i18n="why_3_desc">
+          <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="why_3_title">Concurrerende tarieven</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="why_3_desc">
             Eerlijke prijzen zonder verborgen toeslagen of verrassingen. Duidelijke afspraken en gunstige condities voor zowel ad-hoc als vaste klanten.
           </p>
         </div>
@@ -848,8 +849,8 @@
           <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-black text-lg mb-4">
             04
           </div>
-          <h3 class="text-lg font-extrabold text-asnel-navy tracking-tight" data-i18n="why_4_title">Toegewijd & professioneel team</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed" data-i18n="why_4_desc">
+          <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="why_4_title">Toegewijd & professioneel team</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="why_4_desc">
             Onze chauffeurs zijn representatief, spreken Nederlands en Engels, zijn VOG-gecheckt en behandelen uw goederen met de grootste zorg.
           </p>
         </div>
@@ -859,8 +860,8 @@
           <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center font-black text-lg mb-4">
             05
           </div>
-          <h3 class="text-lg font-extrabold text-asnel-navy tracking-tight" data-i18n="why_5_title">Klanttevredenheid voorop</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed" data-i18n="why_5_desc">
+          <h3 class="text-lg font-bold text-asnel-navy tracking-tight" data-i18n="why_5_title">Klanttevredenheid voorop</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="why_5_desc">
             U krijgt bij ons direct contact met een persoonlijke planner in plaats van een lang keuzemenu. Wij lossen uitdagingen direct op.
           </p>
         </div>
@@ -883,7 +884,7 @@
           <div class="w-12 h-12 rounded-2xl bg-asnel-navy text-white flex items-center justify-center mb-6">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
           </div>
-          <h3 class="text-2xl font-extrabold text-asnel-navy tracking-tight" data-i18n="about_card_title">Over ASNEL Logistiek</h3>
+          <h3 class="text-xl font-bold text-asnel-navy tracking-tight" data-i18n="about_card_title">Over ASNEL Logistiek</h3>
           <p class="text-sm text-slate-600 mt-4 leading-relaxed" data-i18n="about_card_desc">
             ASNEL Logistiek is een dynamisch en klantgericht logistiek bedrijf gevestigd in Utrecht, het centrale knooppunt van Nederland. Wij zijn gespecialiseerd in snelle, betrouwbare en flexibele transportoplossingen voor bedrijven van alle groottes: van MKB en e-commerce tot multinationals en spoedeisende zendingen.
           </p>
@@ -894,7 +895,7 @@
           <div class="w-12 h-12 rounded-2xl bg-asnel-orange text-white flex items-center justify-center mb-6">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
           </div>
-          <h3 class="text-2xl font-extrabold text-asnel-navy tracking-tight" data-i18n="mission_title">Onze Missie</h3>
+          <h3 class="text-xl font-bold text-asnel-navy tracking-tight" data-i18n="mission_title">Onze Missie</h3>
           <p class="text-sm text-slate-700 mt-4 leading-relaxed" data-i18n="mission_desc">
             Het leveren van efficiënte, veilige en flexibele logistieke oplossingen die onze klanten helpen slagen in een snel veranderende economie.
           </p>
@@ -905,7 +906,7 @@
           <div class="w-12 h-12 rounded-2xl bg-asnel-navy text-white flex items-center justify-center mb-6">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
           </div>
-          <h3 class="text-2xl font-extrabold text-asnel-navy tracking-tight" data-i18n="vision_title">Onze Visie</h3>
+          <h3 class="text-xl font-bold text-asnel-navy tracking-tight" data-i18n="vision_title">Onze Visie</h3>
           <p class="text-sm text-slate-700 mt-4 leading-relaxed" data-i18n="vision_desc">
             De voorkeurs logistieke partner in Nederland zijn, bekend en gewaardeerd om onze betrouwbaarheid, uitstekende service en persoonlijke toewijding.
           </p>
@@ -926,7 +927,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="fleet_tag">
           Modern Wagenpark
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy mt-4 tracking-tight" data-i18n="fleet_title">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy mt-4 tracking-tight" data-i18n="fleet_title">
           Het Juiste Voertuig Voor Elke Zending
         </h2>
         <p class="text-base text-slate-600 mt-3 leading-relaxed" data-i18n="fleet_subtitle">
@@ -942,9 +943,9 @@
             <svg class="w-24 h-24 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"></path></svg>
           </div>
           <div class="p-6">
-            <h4 class="text-lg font-extrabold text-asnel-navy" data-i18n="fleet_van1_title">Stads Bestelwagen (Compact)</h4>
+            <h4 class="text-lg font-bold text-asnel-navy" data-i18n="fleet_van1_title">Stads Bestelwagen (Compact)</h4>
             <div class="text-xs font-bold text-asnel-orange mt-1 uppercase" data-i18n="fleet_van1_spec">Tot 500 kg • 2,5 m³ • 1 Europallet</div>
-            <p class="text-xs text-slate-600 mt-3 leading-relaxed" data-i18n="fleet_van1_desc">
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="fleet_van1_desc">
               Ideaal voor spoeddocumenten, e-commerce pakketten en snelle stadsdistributie in Utrecht en de Randstad.
             </p>
           </div>
@@ -956,9 +957,9 @@
             <svg class="w-28 h-28 text-asnel-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 17a2 2 0 11-4 0 2 2 0 014 0zM18 17a2 2 0 11-4 0 2 2 0 014 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 16V5a1 1 0 00-1-1H3a1 1 0 00-1 1v11a1 1 0 001 1h1m8-1a1 1 0 01-1 1H8m4-1V7a1 1 0 011-1h3.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-7-1a1 1 0 001 1h1"></path></svg>
           </div>
           <div class="p-6">
-            <h4 class="text-lg font-extrabold text-asnel-navy" data-i18n="fleet_van2_title">Middelgrote Bestelbus (Vito / Transit)</h4>
+            <h4 class="text-lg font-bold text-asnel-navy" data-i18n="fleet_van2_title">Middelgrote Bestelbus (Vito / Transit)</h4>
             <div class="text-xs font-bold text-asnel-orange mt-1 uppercase" data-i18n="fleet_van2_spec">Tot 1.100 kg • 6 m³ • 2 Europallets</div>
-            <p class="text-xs text-slate-600 mt-3 leading-relaxed" data-i18n="fleet_van2_desc">
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="fleet_van2_desc">
               De ultieme allrounder voor zakelijke leveringen, retailbevoorrading en spoedzendingen van grotere volumes.
             </p>
           </div>
@@ -970,9 +971,9 @@
             <svg class="w-32 h-32 text-asnel-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 17a2 2 0 11-4 0 2 2 0 014 0zM20 17a2 2 0 11-4 0 2 2 0 014 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 16V4a1 1 0 00-1-1H2a1 1 0 00-1 1v12a1 1 0 001 1h1m11-1a1 1 0 01-1 1H8m6-1V6a1 1 0 011-1h4.586a1 1 0 01.707.293l2.414 2.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1"></path></svg>
           </div>
           <div class="p-6">
-            <h4 class="text-lg font-extrabold text-asnel-navy" data-i18n="fleet_van3_title">Grote Bakwagen met Laadklep</h4>
+            <h4 class="text-lg font-bold text-asnel-navy" data-i18n="fleet_van3_title">Grote Bakwagen met Laadklep</h4>
             <div class="text-xs font-bold text-asnel-orange mt-1 uppercase" data-i18n="fleet_van3_spec">Tot 1.500 kg • 20 m³ • 8 Europallets</div>
-            <p class="text-xs text-slate-600 mt-3 leading-relaxed" data-i18n="fleet_van3_desc">
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="fleet_van3_desc">
               Voor zware pallets, grote displays, beursleveringen en complete bedrijfsverhuizingen.
             </p>
           </div>
@@ -993,7 +994,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="review_tag">
           Ervaringen van Klanten
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy mt-4 tracking-tight" data-i18n="review_title">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy mt-4 tracking-tight" data-i18n="review_title">
           Wat Onze Partners Zeggen
         </h2>
       </div>
@@ -1055,7 +1056,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="careers_tag">
           Word Onze Collega • Vacatures
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy mt-4 tracking-tight" data-i18n="careers_title">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy mt-4 tracking-tight" data-i18n="careers_title">
           Word Onze Nieuwe Koerier in Utrecht
         </h2>
         <p class="text-base text-slate-600 mt-3 leading-relaxed" data-i18n="careers_subtitle">
@@ -1070,7 +1071,7 @@
             <span>📍</span>
             <span data-i18n="careers_utrecht_pref_badge">Belangrijke Voorkeur</span>
           </div>
-          <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3" data-i18n="careers_utrecht_pref_title">
+          <h3 class="text-xl sm:text-2xl font-bold tracking-tight mb-3" data-i18n="careers_utrecht_pref_title">
             Bij voorkeur woonachtig in Utrecht en directe omgeving
           </h3>
           <p class="text-sm sm:text-base text-orange-50 leading-relaxed font-normal" data-i18n="careers_utrecht_pref_desc">
@@ -1083,29 +1084,29 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
         <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
           <div class="w-12 h-12 rounded-xl bg-orange-100 text-asnel-orange flex items-center justify-center mb-4 text-xl">🤝</div>
-          <h4 class="font-extrabold text-asnel-navy text-base mb-2" data-i18n="careers_perk1_title">Prettige Werksfeer & Warm Team</h4>
-          <p class="text-xs text-slate-600 leading-relaxed" data-i18n="careers_perk1_desc">Bij ASNEL ben je geen nummer maar een gewaardeerde collega. Wij geloven in open communicatie, teamwork, een glimlach aan de deur en een fijne werkomgeving waar we elkaar altijd ondersteunen.</p>
+          <h4 class="font-bold text-asnel-navy text-lg mb-2" data-i18n="careers_perk1_title">Prettige Werksfeer & Warm Team</h4>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="careers_perk1_desc">Bij ASNEL ben je geen nummer maar een gewaardeerde collega. Wij geloven in open communicatie, teamwork, een glimlach aan de deur en een fijne werkomgeving waar we elkaar altijd ondersteunen.</p>
         </div>
         <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
           <div class="w-12 h-12 rounded-xl bg-blue-100 text-asnel-navy flex items-center justify-center mb-4 text-xl">🚐</div>
-          <h4 class="font-extrabold text-asnel-navy text-base mb-2" data-i18n="careers_perk2_title">Modern & Schoon Wagenpark</h4>
-          <p class="text-xs text-slate-600 leading-relaxed" data-i18n="careers_perk2_desc">Rijd in een moderne, schone en veilige bestelbus met up-to-date navigatie, goede airconditioning en comfortabele uitrusting.</p>
+          <h4 class="font-bold text-asnel-navy text-lg mb-2" data-i18n="careers_perk2_title">Modern & Schoon Wagenpark</h4>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="careers_perk2_desc">Rijd in een moderne, schone en veilige bestelbus met up-to-date navigatie, goede airconditioning en comfortabele uitrusting.</p>
         </div>
         <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
           <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4 text-xl">⭐</div>
-          <h4 class="font-extrabold text-asnel-navy text-base mb-2" data-i18n="careers_perk3_title">Flexibiliteit & Goede Voorwaarden</h4>
-          <p class="text-xs text-slate-600 leading-relaxed" data-i18n="careers_perk3_desc">Eerlijke en stipte beloning, volop ruimte voor zowel fulltime als parttime inzetbaarheid, en doorgroeikansen tijdens onze groei.</p>
+          <h4 class="font-bold text-asnel-navy text-lg mb-2" data-i18n="careers_perk3_title">Flexibiliteit & Goede Voorwaarden</h4>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="careers_perk3_desc">Eerlijke en stipte beloning, volop ruimte voor zowel fulltime als parttime inzetbaarheid, en doorgroeikansen tijdens onze groei.</p>
         </div>
         <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
           <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4 text-xl">😊</div>
-          <h4 class="font-extrabold text-asnel-navy text-base mb-2" data-i18n="careers_perk4_title">Trots op je Werk aan de Deur</h4>
-          <p class="text-xs text-slate-600 leading-relaxed" data-i18n="careers_perk4_desc">Jij bezorgt niet alleen pakketten, maar ook een glimlach en betrouwbaarheid. Onze klanten waarderen representatieve en vriendelijke chauffeurs enorm.</p>
+          <h4 class="font-bold text-asnel-navy text-lg mb-2" data-i18n="careers_perk4_title">Trots op je Werk aan de Deur</h4>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="careers_perk4_desc">Jij bezorgt niet alleen pakketten, maar ook een glimlach en betrouwbaarheid. Onze klanten waarderen representatieve en vriendelijke chauffeurs enorm.</p>
         </div>
       </div>
 
       <!-- Career Apply CTA Bar -->
       <div class="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 text-center max-w-3xl mx-auto shadow-sm">
-        <h4 class="text-xl sm:text-2xl font-extrabold text-asnel-navy tracking-tight mb-2" data-i18n="careers_cta_title">Heb je een Rijbewijs B en woon je in Utrecht?</h4>
+        <h4 class="text-xl sm:text-2xl font-bold text-asnel-navy tracking-tight mb-2" data-i18n="careers_cta_title">Heb je een Rijbewijs B en woon je in Utrecht?</h4>
         <p class="text-sm text-slate-600 mb-6 max-w-xl mx-auto leading-relaxed" data-i18n="careers_cta_desc">Sluit je aan bij het leukste koeriersteam van Utrecht. Solliciteer direct in 1 minuut via WhatsApp of stuur een e-mail!</p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a href="https://wa.me/31612345678?text=Hallo%20ASNEL%2C%20ik%20woon%20in%20Utrecht%20en%20wil%20graag%20solliciteren%20als%20koerier!" target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-md hover:shadow-lg transition">
@@ -1133,7 +1134,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="contact_tag">
           Neem Direct Contact Op
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy mt-4 tracking-tight" data-i18n="contact_title">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy mt-4 tracking-tight" data-i18n="contact_title">
           Klaar Om Uw Zending Te Versturen?
         </h2>
         <p class="text-base text-slate-600 mt-3 leading-relaxed" data-i18n="contact_subtitle">
@@ -1154,7 +1155,7 @@
               </div>
               <div>
                 <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block" data-i18n="contact_card_phone">Bel Ons Direct (24/7)</span>
-                <span class="text-xl font-extrabold text-asnel-navy group-hover:text-asnel-orange transition block mt-0.5" data-i18n="contact_card_phone_num">+31 6 1234 5678</span>
+                <span class="text-lg font-bold text-asnel-navy group-hover:text-asnel-orange transition block mt-0.5" data-i18n="contact_card_phone_num">+31 6 1234 5678</span>
                 <span class="text-xs text-slate-500 block mt-1" data-i18n="contact_card_phone_sub">Direct contact met de dienstdoende planner</span>
               </div>
             </div>
@@ -1168,7 +1169,7 @@
               </div>
               <div>
                 <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block" data-i18n="contact_card_email">Stuur Een E-mail</span>
-                <span class="text-lg font-extrabold text-asnel-navy group-hover:text-asnel-orange transition block mt-0.5" data-i18n="contact_card_email_addr">info@asnel-logistiek.nl</span>
+                <span class="text-lg font-bold text-asnel-navy group-hover:text-asnel-orange transition block mt-0.5" data-i18n="contact_card_email_addr">info@asnel-logistiek.nl</span>
                 <span class="text-xs text-slate-500 block mt-1" data-i18n="contact_card_email_sub">Binnen 30 minuten reactie tijdens kantooruren</span>
               </div>
             </div>
@@ -1182,7 +1183,7 @@
               </div>
               <div>
                 <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block" data-i18n="contact_card_location">Kantoor & Hub</span>
-                <span class="text-lg font-extrabold text-asnel-navy block mt-0.5" data-i18n="contact_card_location_val">Utrecht, Nederland</span>
+                <span class="text-lg font-bold text-asnel-navy block mt-0.5" data-i18n="contact_card_location_val">Utrecht, Nederland</span>
                 <span class="text-xs text-slate-500 block mt-1" data-i18n="contact_card_location_sub">Centraal distributiepunt voor heel Nederland</span>
               </div>
             </div>
@@ -1198,48 +1199,48 @@
 
         <!-- Right Column: Interactive Booking Form -->
         <div id="booking-card" class="lg:col-span-7 bg-white p-7 sm:p-10 rounded-3xl border border-slate-200 shadow-xl transition-all duration-300">
-          <h3 class="text-2xl font-extrabold text-asnel-navy tracking-tight mb-2" data-i18n="form_legend">
+          <h3 class="text-xl font-bold text-asnel-navy tracking-tight mb-2" data-i18n="form_legend">
             Offerte Aanvragen / Rit Reserveren
           </h3>
-          <p class="text-xs text-slate-500 mb-6">Vul het formulier in voor een snelle bevestiging of prijsindicatie.</p>
+          <p class="text-sm text-slate-500 mb-6">Vul het formulier in voor een snelle bevestiging of prijsindicatie.</p>
 
           <form id="booking-quote-form" class="space-y-4">
             
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_name">Uw Naam *</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_name">Uw Naam *</label>
                 <input type="text" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
               </div>
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_company">Bedrijfsnaam</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_company">Bedrijfsnaam</label>
                 <input type="text" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
               </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_phone">Telefoonnummer *</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_phone">Telefoonnummer *</label>
                 <input type="tel" required placeholder="+31 6 ..." class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
               </div>
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_email">E-mailadres *</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_email">E-mailadres *</label>
                 <input type="email" required placeholder="naam@bedrijf.nl" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
               </div>
             </div>
 
             <div>
-              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_pickup">Ophaaladres (Straat, Nr, Postcode, Stad) *</label>
+              <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_pickup">Ophaaladres (Straat, Nr, Postcode, Stad) *</label>
               <input type="text" id="form-pickup" required placeholder="Bijv. Lage Weide 12, 3542 AR Utrecht" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
             </div>
 
             <div>
-              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_delivery">Afleveradres (Straat, Nr, Postcode, Stad) *</label>
+              <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_delivery">Afleveradres (Straat, Nr, Postcode, Stad) *</label>
               <input type="text" id="form-delivery" required placeholder="Bijv. Keizersgracht 100, 1015 AA Amsterdam" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_urgency">Gewenste Urgentie *</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_urgency">Gewenste Urgentie *</label>
                 <select id="form-urgency" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
                   <option value="direct" data-i18n="form_urgency_direct">Spoed (z.s.m. ophalen)</option>
                   <option value="today" data-i18n="form_urgency_today">Vandaag voor 18:00</option>
@@ -1248,13 +1249,13 @@
               </div>
 
               <div>
-                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_goods">Type Goederen & Gewicht *</label>
+                <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_goods">Type Goederen & Gewicht *</label>
                 <input type="text" required placeholder="Bijv. 2 dozen elektronica, 15 kg" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none">
               </div>
             </div>
 
             <div>
-              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1" data-i18n="form_notes">Aanvullende Instructies of Laad-/Losinformatie</label>
+              <label class="block text-sm font-semibold text-slate-700 mb-1" data-i18n="form_notes">Aanvullende Instructies of Laad-/Losinformatie</label>
               <textarea id="form-notes" rows="3" placeholder="Optionele instructies, contactpersoon op locatie, referentienummer..." class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold focus:ring-2 focus:ring-asnel-orange outline-none"></textarea>
             </div>
 
@@ -1280,7 +1281,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-asnel-orange px-3 py-1 bg-orange-50 rounded-full border border-orange-200" data-i18n="faq_tag">
           Veelgestelde Vragen
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-asnel-navy mt-4 tracking-tight" data-i18n="faq_title">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-asnel-navy mt-4 tracking-tight" data-i18n="faq_title">
           Alles Wat U Moet Weten
         </h2>
       </div>
@@ -1288,7 +1289,7 @@
       <div class="space-y-4">
         
         <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
-          <button type="button" class="faq-question w-full p-5 text-left font-extrabold text-sm sm:text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
+          <button type="button" class="faq-question w-full p-5 text-left font-semibold text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
             <span data-i18n="faq_q1">Hoe snel kan ASNEL Logistiek ter plaatse zijn in Utrecht?</span>
             <svg class="faq-icon w-5 h-5 text-slate-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
@@ -1298,7 +1299,7 @@
         </div>
 
         <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
-          <button type="button" class="faq-question w-full p-5 text-left font-extrabold text-sm sm:text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
+          <button type="button" class="faq-question w-full p-5 text-left font-semibold text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
             <span data-i18n="faq_q2">Zijn mijn goederen verzekerd tijdens het transport?</span>
             <svg class="faq-icon w-5 h-5 text-slate-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
@@ -1308,7 +1309,7 @@
         </div>
 
         <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
-          <button type="button" class="faq-question w-full p-5 text-left font-extrabold text-sm sm:text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
+          <button type="button" class="faq-question w-full p-5 text-left font-semibold text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
             <span data-i18n="faq_q3">Rijden jullie ook 's nachts, in het weekend en op feestdagen?</span>
             <svg class="faq-icon w-5 h-5 text-slate-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
@@ -1318,7 +1319,7 @@
         </div>
 
         <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
-          <button type="button" class="faq-question w-full p-5 text-left font-extrabold text-sm sm:text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
+          <button type="button" class="faq-question w-full p-5 text-left font-semibold text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
             <span data-i18n="faq_q4">Bieden jullie ook vaste contracten of structurele routes voor bedrijven?</span>
             <svg class="faq-icon w-5 h-5 text-slate-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
@@ -1328,7 +1329,7 @@
         </div>
 
         <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
-          <button type="button" class="faq-question w-full p-5 text-left font-extrabold text-sm sm:text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
+          <button type="button" class="faq-question w-full p-5 text-left font-semibold text-base text-asnel-navy flex justify-between items-center hover:text-asnel-orange transition">
             <span data-i18n="faq_q5">Hoe kan ik betalen voor een rit?</span>
             <svg class="faq-icon w-5 h-5 text-slate-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
@@ -1358,12 +1359,12 @@
               <span class="block text-xl font-extrabold tracking-tight text-white">
                 ASNEL <span class="text-asnel-orange font-normal">LOGISTIEK</span>
               </span>
-              <span class="block text-[10px] tracking-wider text-slate-400 uppercase font-semibold">
+              <span class="block text-xs tracking-wider text-slate-400 uppercase font-semibold">
                 Reliable Logistics. Together Forward.
               </span>
             </div>
           </div>
-          <p class="text-xs text-slate-400 max-w-sm leading-relaxed" data-i18n="footer_tagline">
+          <p class="text-sm text-slate-400 max-w-sm leading-relaxed" data-i18n="footer_tagline">
             Moving Your Business Forward. Reliable. Flexible. On Time.
           </p>
           <div class="text-xs space-y-1 text-slate-400 pt-2">
@@ -1375,7 +1376,7 @@
 
         <!-- Services Links -->
         <div>
-          <h5 class="text-white text-xs font-extrabold uppercase tracking-wider mb-4" data-i18n="footer_services">Onze Diensten</h5>
+          <h5 class="text-white text-sm font-bold mb-4" data-i18n="footer_services">Onze Diensten</h5>
           <ul class="space-y-2 text-xs">
             <li><a href="#services" class="hover:text-asnel-orange transition" data-i18n="service_1_title">Spoedleveringen</a></li>
             <li><a href="#services" class="hover:text-asnel-orange transition" data-i18n="service_2_title">Transport & Distributie</a></li>
@@ -1387,7 +1388,7 @@
 
         <!-- Company Links -->
         <div>
-          <h5 class="text-white text-xs font-extrabold uppercase tracking-wider mb-4" data-i18n="footer_company">Over ASNEL</h5>
+          <h5 class="text-white text-sm font-bold mb-4" data-i18n="footer_company">Over ASNEL</h5>
           <ul class="space-y-2 text-xs">
             <li><a href="#about" class="hover:text-asnel-orange transition" data-i18n="nav_about">Over Ons</a></li>
             <li><a href="#why-us" class="hover:text-asnel-orange transition" data-i18n="nav_why_us">Waarom ASNEL</a></li>
@@ -1399,7 +1400,7 @@
 
         <!-- Legal & Regulatory -->
         <div>
-          <h5 class="text-white text-xs font-extrabold uppercase tracking-wider mb-4" data-i18n="footer_legal">Juridisch & Certificering</h5>
+          <h5 class="text-white text-sm font-bold mb-4" data-i18n="footer_legal">Juridisch & Certificering</h5>
           <ul class="space-y-2 text-xs text-slate-400">
             <li><span data-i18n="footer_terms">Algemene Vervoerscondities (AVC)</span></li>
             <li><span data-i18n="footer_cmr">CMR Verdrag (Grensoverschrijdend)</span></li>
@@ -1428,7 +1429,7 @@
       <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
       </div>
-      <h3 class="text-2xl font-extrabold text-asnel-navy tracking-tight" data-i18n="form_success_title">Aanvraag Succesvol Ontvangen!</h3>
+      <h3 class="text-xl font-bold text-asnel-navy tracking-tight" data-i18n="form_success_title">Aanvraag Succesvol Ontvangen!</h3>
       <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="form_success_msg">
         Bedankt voor uw aanvraag. Een van onze logistieke planners in Utrecht neemt binnen 15 minuten telefonisch of per e-mail contact met u op.
       </p>

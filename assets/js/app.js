@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFAQ();
   initMobileMenu();
   initScrollEffects();
+  initScrollReveal();
 });
 
 /* ==========================================================
@@ -423,7 +424,7 @@ function renderTracking(code) {
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path></svg>
           </div>
           <div>
-            <div class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">${originLabel}</div>
+            <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">${originLabel}</div>
             <div class="text-sm font-bold text-slate-800">${originText}</div>
           </div>
         </div>
@@ -433,7 +434,7 @@ function renderTracking(code) {
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
           </div>
           <div>
-            <div class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">${destLabel}</div>
+            <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">${destLabel}</div>
             <div class="text-sm font-bold text-slate-800">${destinationText}</div>
           </div>
         </div>
@@ -534,18 +535,33 @@ function initFAQ() {
 function initMobileMenu() {
   const toggleBtn = document.getElementById('mobile-menu-btn');
   const mobileMenu = document.getElementById('mobile-menu');
+  const navbar = document.getElementById('main-navbar');
+  const iconOpen = document.getElementById('menu-icon-open');
+  const iconClose = document.getElementById('menu-icon-close');
+  if (!toggleBtn || !mobileMenu) return;
 
-  if (toggleBtn && mobileMenu) {
-    toggleBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
+  // Fill the rest of the screen below the navbar (top bar may still be visible above it)
+  const fitHeight = () => {
+    const navBottom = navbar ? navbar.getBoundingClientRect().bottom : 80;
+    mobileMenu.style.height = `${window.innerHeight - navBottom}px`;
+  };
 
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-      });
-    });
-  }
+  const setOpen = (open) => {
+    mobileMenu.classList.toggle('hidden', !open);
+    iconOpen?.classList.toggle('hidden', open);
+    iconClose?.classList.toggle('hidden', !open);
+    toggleBtn.setAttribute('aria-expanded', String(open));
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (open) fitHeight();
+  };
+
+  toggleBtn.addEventListener('click', () => setOpen(mobileMenu.classList.contains('hidden')));
+  mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 1280) setOpen(false);
+    else if (!mobileMenu.classList.contains('hidden')) fitHeight();
+  });
 }
 
 /* ==========================================================
@@ -562,6 +578,83 @@ function initScrollEffects() {
       navbar?.classList.add('bg-white/90');
     }
   });
+}
+
+/* ==========================================================
+   SCROLL REVEAL ANIMATIONS (all sections + footer)
+   ========================================================== */
+function initScrollReveal() {
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const STAGGER = 110; // ms between siblings
+  const MAX_DELAY = 550;
+
+  const mark = (el, variant = '', delay = 0) => {
+    if (!el || el.classList.contains('reveal')) return;
+    el.classList.add('reveal');
+    if (variant) el.classList.add(variant);
+    el.style.setProperty('--reveal-delay', `${Math.min(delay, MAX_DELAY)}ms`);
+  };
+
+  const staggerChildren = (parent, variant = '') => {
+    [...parent.children].forEach((child, i) => mark(child, variant, i * STAGGER));
+  };
+
+  // Columns layouts (lg:col-span-*) slide in from the sides, card grids stagger up
+  const handleGrid = (grid) => {
+    const items = [...grid.children];
+    const isColumns = items.length === 2 && items.every(c => /lg:col-span-/.test(c.className));
+    if (isColumns) {
+      mark(items[0], 'reveal-left', 0);
+      mark(items[1], 'reveal-right', 150);
+    } else {
+      staggerChildren(grid);
+    }
+  };
+
+  document.querySelectorAll('section, footer').forEach(section => {
+    const container = section.querySelector(':scope > div');
+    if (!container) return;
+
+    [...container.children].forEach(block => {
+      if (block.classList.contains('grid')) {
+        handleGrid(block);
+        // Banner wrappers that hold an inner grid
+      } else if (block.querySelector(':scope > .grid')) {
+        mark(block, 'reveal-zoom');
+      } else if (block.classList.contains('space-y-4')) {
+        staggerChildren(block); // FAQ list
+      } else {
+        mark(block);
+      }
+    });
+  });
+
+  // Hero: stagger the left column contents for a nicer intro
+  const heroLeft = document.querySelector('#home .lg\\:col-span-7');
+  if (heroLeft) {
+    heroLeft.classList.remove('reveal', 'reveal-left');
+    heroLeft.style.removeProperty('--reveal-delay');
+    staggerChildren(heroLeft);
+  }
+
+  // Replays every time: animates in when entering (from below when scrolling down,
+  // from above when scrolling up) and resets once it fully leaves the viewport.
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      const el = entry.target;
+      if (entry.isIntersecting) {
+        el.classList.add('is-visible');
+      } else {
+        const exitedAbove = entry.boundingClientRect.top < (entry.rootBounds?.top ?? 0);
+        el.classList.toggle('reveal-from-top', exitedAbove);
+        el.classList.remove('is-visible');
+      }
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -60px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 }
 
 function showToast(message, type = 'info') {
