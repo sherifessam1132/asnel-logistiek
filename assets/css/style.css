@@ -19,7 +19,7 @@ html, body {
 /* Smooth Scrolling */
 html {
   scroll-behavior: smooth;
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
 }
 
 /* Custom Scrollbar */
@@ -101,18 +101,8 @@ html {
    RTL & Arabic Typography Support
    ========================================================== */
 [dir="rtl"] {
-  font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   text-align: right;
-}
-
-[dir="rtl"] .tracking-timeline-line {
-  left: auto !important;
-  right: 1rem !important;
-}
-
-[dir="rtl"] .tracking-step-circle {
-  margin-right: 0 !important;
-  margin-left: 1rem !important;
 }
 
 /* Adjust icon margins in RTL */
