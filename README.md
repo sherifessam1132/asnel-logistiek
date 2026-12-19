@@ -42,7 +42,7 @@ Deze gegevens zijn wettelijk verplicht op een Nederlandse bedrijfswebsite en sta
 1. **KvK-nummer** (footer)
 2. **Btw-nummer** (footer)
 3. **Vestigingsadres** (contactblok en footer)
-4. **Telefoonnummer / WhatsApp**: `+31 6 1234 5678` is een voorbeeldnummer. Vervang het overal (ook in de `wa.me/`-links).
+4. **Telefoonnummer / WhatsApp**: `+31 6 2226 4979` (ook gebruikt in de `tel:`- en `wa.me/`-links).
 5. **E-mailadres**: controleer of `info@asnel-logistiek.nl` werkt (ook in `REQUEST_EMAIL` in `app.js`).
 
 Daarnaast aan te raden:
