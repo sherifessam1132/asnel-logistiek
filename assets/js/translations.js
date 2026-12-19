@@ -145,7 +145,7 @@ const translations = {
   },
 
   en: {
-    topbar_location: "Utrecht, the Netherlands",
+    topbar_location: "",
     topbar_tagline: "Courier services from Utrecht, across the Netherlands",
     nav_home: "Home",
     nav_services: "Services",
@@ -159,7 +159,7 @@ const translations = {
 
     hero_badge: "New in Utrecht • Active across the Netherlands",
     hero_title_1: "Your shipment delivered quickly and carefully.",
-    hero_title_2: "From Utrecht.",
+    hero_title_2: "",
     hero_subtitle: "ASNEL Logistiek handles express runs, business distribution and door-to-door delivery. You get one fixed contact person and a clear price up front.",
     hero_feature_1: "Express runs in the Utrecht region",
     hero_feature_2: "Transport under the AVC 2002 terms",
