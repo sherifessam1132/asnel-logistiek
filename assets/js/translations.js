@@ -107,6 +107,7 @@ const translations = {
     contact_subtitle: "Vraag een vrijblijvende offerte aan of neem direct contact met ons op.",
     contact_phone: "Bel ons",
     contact_email: "E-mail",
+    contact_email_cta: "Stuur een e-mail naar ASNEL-Logistiek",
     contact_whatsapp: "WhatsApp Ons",
 
     form_title: "Uw Aanvraag",
@@ -127,7 +128,7 @@ const translations = {
     form_submit: "Verstuur via e-mail",
     form_submit_note: "Uw e-mailprogramma opent met de ingevulde aanvraag. U hoeft de e-mail alleen nog te versturen.",
     form_success_title: "Bijna klaar",
-    form_success_msg: "Uw e-mailprogramma is geopend met uw aanvraag. Verstuur de e-mail om de aanvraag af te ronden. Opent er niets? Mail naar asnel.logistiek@gmail.com of bel ons.",
+    form_success_msg: "Uw e-mailprogramma is geopend met uw aanvraag. Verstuur de e-mail om de aanvraag af te ronden. Opent er niets? Bel of WhatsApp ons.",
 
     faq_tag: "Veelgestelde Vragen",
     faq_title: "Goed om te weten",
@@ -145,7 +146,7 @@ const translations = {
     faq_a6: "Zakelijke klanten betalen op factuur. Voor particulieren spreken wij de betaalwijze af in de offerte.",
 
     privacy_title: "Privacyverklaring",
-    privacy_p1: "ASNEL-Logistiek (Utrecht) is verantwoordelijk voor de verwerking van uw persoonsgegevens. Vragen? Mail naar asnel.logistiek@gmail.com.",
+    privacy_p1: "ASNEL-Logistiek (Utrecht) is verantwoordelijk voor de verwerking van uw persoonsgegevens. Vragen? <a href=\"mailto:asnel.logistiek@gmail.com\" class=\"underline hover:text-asnel-orange\">Stuur ons een e-mail</a>.",
     privacy_p2: "<strong>Welke gegevens?</strong> Naam, bedrijfsnaam, telefoonnummer, e-mailadres, adressen en informatie over uw zending die u zelf aan ons geeft.",
     privacy_p3: "<strong>Waarvoor?</strong> Om uw aanvraag te beantwoorden, de rit uit te voeren en te factureren. Wij verkopen uw gegevens nooit en delen ze alleen als dat nodig is voor de rit of wettelijk verplicht is.",
     privacy_p4: "<strong>Hoe lang?</strong> Niet langer dan nodig. Facturen en de bijbehorende gegevens bewaren wij 7 jaar, omdat de belastingwet dat verplicht.",
@@ -153,6 +154,7 @@ const translations = {
     privacy_p6: "<strong>Uw rechten.</strong> U mag uw gegevens inzien, laten aanpassen of laten verwijderen, en bezwaar maken. Stuur hiervoor een e-mail. Bent u niet tevreden? U kunt een klacht indienen bij de Autoriteit Persoonsgegevens.",
 
     footer_company: "Bedrijfsgegevens",
+    footer_email_link: "E-mail ASNEL-Logistiek",
     footer_kvk: "KvK-nummer",
     footer_vat: "Btw-nummer",
     footer_legal: "Voorwaarden",
@@ -266,6 +268,7 @@ const translations = {
     contact_subtitle: "Request a free, no-obligation quote or contact us directly.",
     contact_phone: "Call us",
     contact_email: "Email",
+    contact_email_cta: "Send an email to ASNEL-Logistiek",
     contact_whatsapp: "WhatsApp Us",
 
     form_title: "Your Request",
@@ -286,7 +289,7 @@ const translations = {
     form_submit: "Send by email",
     form_submit_note: "Your email program opens with the completed request. You only need to send the email.",
     form_success_title: "Almost done",
-    form_success_msg: "Your email program has opened with your request. Send the email to complete it. Nothing opened? Email asnel.logistiek@gmail.com or call us.",
+    form_success_msg: "Your email program has opened with your request. Send the email to complete it. Nothing opened? Call or WhatsApp us.",
 
     faq_tag: "Frequently Asked Questions",
     faq_title: "Good to know",
@@ -304,7 +307,7 @@ const translations = {
     faq_a6: "Business customers pay by invoice. For private customers we agree the payment method in the quote.",
 
     privacy_title: "Privacy Statement",
-    privacy_p1: "ASNEL-Logistiek (Utrecht) is responsible for processing your personal data. Questions? Email asnel.logistiek@gmail.com.",
+    privacy_p1: "ASNEL-Logistiek (Utrecht) is responsible for processing your personal data. Questions? <a href=\"mailto:asnel.logistiek@gmail.com\" class=\"underline hover:text-asnel-orange\">Send us an email</a>.",
     privacy_p2: "<strong>What data?</strong> Name, company name, phone number, email address, addresses and information about your shipment that you give us yourself.",
     privacy_p3: "<strong>What for?</strong> To answer your request, carry out the run and send the invoice. We never sell your data and only share it when needed for the run or required by law.",
     privacy_p4: "<strong>How long?</strong> No longer than necessary. We keep invoices and related data for 7 years, as required by Dutch tax law.",
@@ -312,6 +315,7 @@ const translations = {
     privacy_p6: "<strong>Your rights.</strong> You may view, correct or delete your data, and object to its use. Just send us an email. Not satisfied? You can file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens).",
 
     footer_company: "Company Details",
+    footer_email_link: "Email ASNEL-Logistiek",
     footer_kvk: "Chamber of Commerce (KvK) no.",
     footer_vat: "VAT no.",
     footer_legal: "Terms",
@@ -425,6 +429,7 @@ const translations = {
     contact_subtitle: "اطلب عرض سعر مجاني وبدون التزام، أو تواصل معنا مباشرة.",
     contact_phone: "اتصل بنا",
     contact_email: "البريد الإلكتروني",
+    contact_email_cta: "أرسل بريداً إلكترونياً إلى أسنيل-لوجستيك",
     contact_whatsapp: "راسلنا على واتساب",
 
     form_title: "طلبك",
@@ -445,7 +450,7 @@ const translations = {
     form_submit: "أرسل عبر البريد الإلكتروني",
     form_submit_note: "سيفتح برنامج البريد لديك مع الطلب جاهزاً. عليك فقط إرسال الرسالة.",
     form_success_title: "اقتربت من الانتهاء",
-    form_success_msg: "تم فتح برنامج البريد مع طلبك. أرسل الرسالة لإكمال الطلب. لم يفتح شيء؟ راسلنا على asnel.logistiek@gmail.com أو اتصل بنا.",
+    form_success_msg: "تم فتح برنامج البريد مع طلبك. أرسل الرسالة لإكمال الطلب. لم يفتح شيء؟ اتصل بنا أو راسلنا على واتساب.",
 
     faq_tag: "الأسئلة الشائعة",
     faq_title: "معلومات مفيدة",
@@ -463,7 +468,7 @@ const translations = {
     faq_a6: "تدفع الشركات عن طريق الفاتورة. وللأفراد نتفق على طريقة الدفع في عرض السعر.",
 
     privacy_title: "بيان الخصوصية",
-    privacy_p1: "أسنيل-لوجستيك (أوترخت) مسؤولة عن معالجة بياناتك الشخصية. لديك سؤال؟ راسلنا على asnel.logistiek@gmail.com.",
+    privacy_p1: "أسنيل-لوجستيك (أوترخت) مسؤولة عن معالجة بياناتك الشخصية. لديك سؤال؟ <a href=\"mailto:asnel.logistiek@gmail.com\" class=\"underline hover:text-asnel-orange\">أرسل لنا بريداً إلكترونياً</a>.",
     privacy_p2: "<strong>ما البيانات؟</strong> الاسم واسم الشركة ورقم الهاتف والبريد الإلكتروني والعناوين ومعلومات الشحنة التي تقدمها لنا بنفسك.",
     privacy_p3: "<strong>لماذا؟</strong> للرد على طلبك وتنفيذ الرحلة وإصدار الفاتورة. لا نبيع بياناتك أبداً، ولا نشاركها إلا عند الحاجة لتنفيذ الرحلة أو عندما يفرض القانون ذلك.",
     privacy_p4: "<strong>إلى متى؟</strong> ليس أطول من اللازم. نحتفظ بالفواتير والبيانات المرتبطة بها لمدة 7 سنوات كما يفرض قانون الضرائب الهولندي.",
@@ -471,6 +476,7 @@ const translations = {
     privacy_p6: "<strong>حقوقك.</strong> يحق لك الاطلاع على بياناتك أو تصحيحها أو حذفها، والاعتراض على استخدامها. أرسل لنا بريداً إلكترونياً. غير راضٍ؟ يمكنك تقديم شكوى إلى هيئة حماية البيانات الهولندية (Autoriteit Persoonsgegevens).",
 
     footer_company: "بيانات الشركة",
+    footer_email_link: "راسل أسنيل-لوجستيك عبر البريد الإلكتروني",
     footer_kvk: "رقم السجل التجاري (KvK)",
     footer_vat: "الرقم الضريبي",
     footer_legal: "الشروط",

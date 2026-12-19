@@ -43,7 +43,7 @@ Deze gegevens zijn wettelijk verplicht op een Nederlandse bedrijfswebsite en sta
 2. **Btw-nummer** (footer)
 3. **Vestigingsadres** (contactblok en footer)
 4. **Telefoonnummer / WhatsApp**: `+31 6 2226 4979` (ook gebruikt in de `tel:`- en `wa.me/`-links).
-5. **E-mailadres**: controleer of `asnel.logistiek@gmail.com` werkt (ook in `REQUEST_EMAIL` in `app.js`).
+5. **E-mailadres**: controleer of `asnel.logistiek@gmail.com` werkt (ook in `REQUEST_EMAIL` in `app.js`). Het adres wordt niet als tekst getoond; bezoekers zien "Stuur een e-mail naar ASNEL-Logistiek", maar het staat wel in de `mailto:`-links.
 
 Daarnaast aan te raden:
 
