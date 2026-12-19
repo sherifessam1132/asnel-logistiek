@@ -37,7 +37,6 @@ const translations = {
     btn_close: "Sluiten",
 
     hero_title_1: "Uw zending snel en zorgvuldig bezorgd.",
-    hero_title_2: "Vanuit Utrecht.",
     hero_subtitle: "ASNEL-Logistiek verzorgt spoedritten, zakelijke distributie en deur-tot-deur bezorging. U heeft één vast aanspreekpunt en krijgt vooraf een duidelijke prijs.",
     hero_feature_1: "Spoedritten in regio Utrecht",
     hero_feature_2: "Zorgvuldige behandeling van uw zending",
@@ -197,7 +196,6 @@ const translations = {
     btn_close: "Close",
 
     hero_title_1: "Your shipment delivered quickly and carefully.",
-    hero_title_2: "From Utrecht.",
     hero_subtitle: "ASNEL-Logistiek handles express runs, business distribution and door-to-door delivery. You get one fixed contact person and a clear price up front.",
     hero_feature_1: "Express runs in the Utrecht region",
     hero_feature_2: "Careful handling of your shipment",
@@ -357,7 +355,6 @@ const translations = {
     btn_close: "إغلاق",
 
     hero_title_1: "شحنتك تصل بسرعة وعناية.",
-    hero_title_2: "من أوترخت.",
     hero_subtitle: "تقدم أسنيل-لوجستيك التوصيل العاجل والتوزيع للشركات والتوصيل من الباب إلى الباب. لديك شخص واحد للتواصل وتحصل على سعر واضح مسبقاً.",
     hero_feature_1: "توصيل عاجل في منطقة أوترخت",
     hero_feature_2: "تعامل بعناية مع شحنتك",
