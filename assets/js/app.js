@@ -1,5 +1,5 @@
 /**
- * ASNEL Logistiek - Main Application Logic
+ * ASNEL-Logistiek - Main Application Logic
  */
 
 let currentLang = 'nl'; // Default Dutch
@@ -50,6 +50,32 @@ function setLanguage(lang) {
     }
   });
 
+  // Page title and search description
+  const tr = translations[lang];
+  if (tr.meta_title) document.title = tr.meta_title;
+  const metaDesc = document.getElementById('meta-description');
+  if (metaDesc && tr.meta_description) metaDesc.setAttribute('content', tr.meta_description);
+
+  // Image alt texts
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+    const key = el.getAttribute('data-i18n-alt');
+    if (tr[key]) el.setAttribute('alt', tr[key]);
+  });
+
+  // Pre-filled WhatsApp message and e-mail subject
+  document.querySelectorAll('[data-i18n-wa-text]').forEach(el => {
+    const key = el.getAttribute('data-i18n-wa-text');
+    if (!tr[key]) return;
+    const base = el.getAttribute('href').split('?')[0];
+    el.setAttribute('href', `${base}?text=${encodeURIComponent(tr[key])}`);
+  });
+  document.querySelectorAll('[data-i18n-mail-subject]').forEach(el => {
+    const key = el.getAttribute('data-i18n-mail-subject');
+    if (!tr[key]) return;
+    const address = el.getAttribute('href').replace(/^mailto:/, '').split('?')[0];
+    el.setAttribute('href', `mailto:${address}?subject=${encodeURIComponent(tr[key])}`);
+  });
+
   // Update input placeholders with data-i18n-placeholder
   document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
     const key = el.getAttribute('data-i18n-placeholder');
@@ -95,7 +121,7 @@ function setLanguage(lang) {
    2. REQUEST FORM -> opens the visitor's e-mail program
    (No data is sent to a server; the visitor sends the e-mail.)
    ========================================================== */
-const REQUEST_EMAIL = 'info@asnel-logistiek.nl';
+const REQUEST_EMAIL = 'asnel.logistiek@gmail.com';
 
 function initBookingForm() {
   const form = document.getElementById('booking-quote-form');
@@ -109,21 +135,22 @@ function initBookingForm() {
     const urgencySelect = document.getElementById('form-urgency');
     const urgencyText = urgencySelect ? urgencySelect.options[urgencySelect.selectedIndex].text : '';
 
+    const tr = translations[currentLang] || translations.nl;
     const body = [
-      `Naam: ${val('form-name')}`,
-      `Bedrijf: ${val('form-company') || '-'}`,
-      `Telefoon: ${val('form-phone')}`,
-      `E-mail: ${val('form-email')}`,
+      `${tr.mail_name}: ${val('form-name')}`,
+      `${tr.mail_company}: ${val('form-company') || '-'}`,
+      `${tr.mail_phone}: ${val('form-phone')}`,
+      `${tr.mail_email}: ${val('form-email')}`,
       '',
-      `Ophaaladres: ${val('form-pickup')}`,
-      `Afleveradres: ${val('form-delivery')}`,
-      `Wanneer: ${urgencyText}`,
-      `Zending: ${val('form-goods')}`,
+      `${tr.mail_pickup}: ${val('form-pickup')}`,
+      `${tr.mail_delivery}: ${val('form-delivery')}`,
+      `${tr.mail_when}: ${urgencyText}`,
+      `${tr.mail_goods}: ${val('form-goods')}`,
       '',
-      `Opmerkingen: ${val('form-notes') || '-'}`
+      `${tr.mail_notes}: ${val('form-notes') || '-'}`
     ].join('\n');
 
-    const subject = `Offerteaanvraag - ${val('form-name')}`;
+    const subject = `${tr.mail_subject} - ${val('form-name')}`;
     window.location.href = `mailto:${REQUEST_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     const modal = document.getElementById('success-modal');

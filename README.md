@@ -1,6 +1,6 @@
-# ASNEL Logistiek - Website
+# ASNEL-Logistiek - Website
 
-Eenvoudige website voor **ASNEL Logistiek**, een koeriers- en transportbedrijf in Utrecht.
+Eenvoudige website voor **ASNEL-Logistiek**, een koeriers- en transportbedrijf in Utrecht.
 
 ## Inhoud van de pagina
 
@@ -43,11 +43,10 @@ Deze gegevens zijn wettelijk verplicht op een Nederlandse bedrijfswebsite en sta
 2. **Btw-nummer** (footer)
 3. **Vestigingsadres** (contactblok en footer)
 4. **Telefoonnummer / WhatsApp**: `+31 6 2226 4979` (ook gebruikt in de `tel:`- en `wa.me/`-links).
-5. **E-mailadres**: controleer of `info@asnel-logistiek.nl` werkt (ook in `REQUEST_EMAIL` in `app.js`).
+5. **E-mailadres**: controleer of `asnel.logistiek@gmail.com` werkt (ook in `REQUEST_EMAIL` in `app.js`).
 
 Daarnaast aan te raden:
 
-- Zorg dat u de **AVC 2002** daadwerkelijk met elke offerte meestuurt, zoals de site belooft.
 - Controleer of u een **Eurovergunning (NIWO)** nodig heeft. Die is verplicht bij beroepsvervoer met een voertuig met meer dan 500 kg laadvermogen.
 - Vervang de **Tailwind CDN** door een lokaal gebouwd CSS-bestand. De CDN is niet bedoeld voor productie en stuurt het IP-adres van bezoekers naar een externe partij.
 - Laat de privacyverklaring en voorwaarden eventueel nog controleren door een jurist.

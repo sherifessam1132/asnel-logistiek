@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ASNEL Logistiek | Koerier & Transport vanuit Utrecht</title>
-  <meta name="description" content="ASNEL Logistiek is een koeriers- en transportbedrijf in Utrecht. Spoedritten, zakelijke distributie en deur-tot-deur bezorging in Nederland. Vraag een vrijblijvende offerte aan.">
+  <title>ASNEL-Logistiek | Koerier & Transport vanuit Utrecht</title>
+  <meta name="description" id="meta-description" content="ASNEL-Logistiek is een koeriers- en transportbedrijf in Utrecht. Spoedritten, zakelijke distributie en deur-tot-deur bezorging in Nederland. Vraag een vrijblijvende offerte aan.">
 
   <!-- Tailwind CSS CDN (voor productie: vervang door een lokaal gebouwd CSS-bestand) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -38,11 +38,7 @@
   <div class="bg-asnel-navy-dark text-slate-300 text-xs py-2 border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
       <div class="flex items-center gap-4 flex-wrap justify-center sm:justify-start">
-        <span class="flex items-center gap-1.5 text-slate-400">
-          <svg class="w-3.5 h-3.5 text-asnel-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-          <span data-i18n="topbar_location">Utrecht, Nederland</span>
-        </span>
-        <span class="hidden md:inline text-slate-600">•</span>
+        <span class="px-2 py-0.5 rounded bg-asnel-orange/20 text-asnel-orange font-bold" data-i18n="topbar_soft_launch">Soft launch</span>
         <span class="hidden md:inline" data-i18n="topbar_tagline">Koeriersdiensten vanuit Utrecht, in heel Nederland</span>
       </div>
 
@@ -69,14 +65,12 @@
       <div class="flex justify-between items-center h-20">
 
         <a href="#home" class="flex items-center gap-2.5 group shrink-0">
-          <img src="./assets/images/logo.jpg" alt="ASNEL Logistiek logo" class="h-12 w-12 object-contain rounded-full shadow-sm border border-slate-100 group-hover:scale-105 transition-transform duration-300">
+          <img src="./assets/images/logo.jpg" alt="ASNEL-Logistiek logo" data-i18n-alt="alt_logo" class="h-12 w-12 object-contain rounded-full shadow-sm border border-slate-100 group-hover:scale-105 transition-transform duration-300">
           <div>
             <span class="block text-lg font-extrabold tracking-tight text-asnel-navy whitespace-nowrap group-hover:text-asnel-orange transition">
               ASNEL <span class="text-asnel-orange font-normal">LOGISTIEK</span>
             </span>
-            <span class="block text-[10px] tracking-wider text-slate-500 uppercase font-semibold whitespace-nowrap">
-              Koerier & Transport • Utrecht
-            </span>
+            <span class="block text-[10px] tracking-wider text-slate-500 uppercase font-semibold whitespace-nowrap" data-i18n="logo_tagline">Koerier & Transport • Utrecht</span>
           </div>
         </a>
 
@@ -138,18 +132,13 @@
 
         <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
 
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-50 border border-orange-200 text-asnel-orange text-xs font-bold shadow-sm">
-            <span class="w-2 h-2 rounded-full bg-asnel-orange"></span>
-            <span data-i18n="hero_badge">Nieuw in Utrecht • Actief in heel Nederland</span>
-          </div>
-
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-asnel-navy tracking-tight leading-[1.15]">
             <span data-i18n="hero_title_1">Uw zending snel en zorgvuldig bezorgd.</span><br>
             <span class="text-gradient-orange" data-i18n="hero_title_2">Vanuit Utrecht.</span>
           </h1>
 
           <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed" data-i18n="hero_subtitle">
-            ASNEL Logistiek verzorgt spoedritten, zakelijke distributie en deur-tot-deur bezorging. U heeft één vast aanspreekpunt en krijgt vooraf een duidelijke prijs.
+            ASNEL-Logistiek verzorgt spoedritten, zakelijke distributie en deur-tot-deur bezorging. U heeft één vast aanspreekpunt en krijgt vooraf een duidelijke prijs.
           </p>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm font-semibold text-slate-700">
@@ -159,7 +148,7 @@
             </div>
             <div class="flex items-center gap-2.5 justify-center lg:justify-start">
               <div class="w-5 h-5 rounded-full bg-orange-100 text-asnel-orange flex items-center justify-center shrink-0">✓</div>
-              <span data-i18n="hero_feature_2">Vervoer volgens de AVC 2002</span>
+              <span data-i18n="hero_feature_2">Zorgvuldige behandeling van uw zending</span>
             </div>
             <div class="flex items-center gap-2.5 justify-center lg:justify-start">
               <div class="w-5 h-5 rounded-full bg-orange-100 text-asnel-orange flex items-center justify-center shrink-0">✓</div>
@@ -229,7 +218,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
 
           <div class="lg:col-span-6 xl:col-span-7 relative h-80 sm:h-96 lg:h-[440px] overflow-hidden">
-            <img src="./assets/images/delivery-banner.jpg" alt="ASNEL Logistiek koerier bij een bezorgadres" class="w-full h-full object-cover object-[center_30%]">
+            <img src="./assets/images/delivery-banner.jpg" alt="ASNEL-Logistiek koerier bij een bezorgadres" data-i18n-alt="alt_banner" class="w-full h-full object-cover object-[center_30%]">
             <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-transparent via-transparent to-asnel-navy/80 lg:to-asnel-navy"></div>
           </div>
 
@@ -365,8 +354,8 @@
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
 
         <div class="bg-white p-8 rounded-3xl border border-slate-200">
-          <h3 class="text-xl font-bold text-asnel-navy tracking-tight" data-i18n="about_title">Over ASNEL Logistiek</h3>
-          <p class="text-sm text-slate-600 mt-4 leading-relaxed" data-i18n="about_desc">ASNEL Logistiek is een jong koeriers- en transportbedrijf uit Utrecht. Vanuit de centrale ligging van Utrecht rijden wij voor bedrijven en particulieren door heel Nederland.</p>
+          <h3 class="text-xl font-bold text-asnel-navy tracking-tight" data-i18n="about_title">Over ASNEL-Logistiek</h3>
+          <p class="text-sm text-slate-600 mt-4 leading-relaxed" data-i18n="about_desc">ASNEL-Logistiek is een jong koeriers- en transportbedrijf uit Utrecht. Vanuit de centrale ligging van Utrecht rijden wij voor bedrijven en particulieren door heel Nederland.</p>
         </div>
 
         <div class="bg-orange-50/60 p-8 rounded-3xl border border-orange-200">
@@ -414,10 +403,10 @@
         <h4 class="text-xl sm:text-2xl font-bold text-asnel-navy tracking-tight mb-2" data-i18n="careers_cta_title">Interesse?</h4>
         <p class="text-sm text-slate-600 mb-6 max-w-xl mx-auto leading-relaxed" data-i18n="careers_cta_desc">Stuur ons een bericht via WhatsApp of e-mail. Wij nemen contact met je op.</p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="https://wa.me/31622264979?text=Hallo%20ASNEL%2C%20ik%20wil%20graag%20solliciteren%20als%20koerier." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-md transition">
+          <a href="https://wa.me/31622264979?text=Hallo%20ASNEL%2C%20ik%20wil%20graag%20solliciteren%20als%20koerier." data-i18n-wa-text="careers_wa_text" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-md transition">
             <span data-i18n="careers_btn_whatsapp">Solliciteer via WhatsApp</span>
           </a>
-          <a href="mailto:info@asnel-logistiek.nl?subject=Sollicitatie%20Koerier" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-asnel-navy bg-white border border-slate-200 hover:bg-slate-100 transition">
+          <a href="mailto:asnel.logistiek@gmail.com?subject=Sollicitatie%20Koerier" data-i18n-mail-subject="careers_mail_subject" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-asnel-navy bg-white border border-slate-200 hover:bg-slate-100 transition">
             <span data-i18n="careers_btn_email">Stuur een E-mail</span>
           </a>
         </div>
@@ -447,16 +436,10 @@
             <span class="text-lg font-bold text-asnel-navy group-hover:text-asnel-orange transition block mt-0.5 dir-ltr">+31 6 2226 4979</span>
           </a>
 
-          <a href="mailto:info@asnel-logistiek.nl" class="block bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-asnel-orange transition group">
+          <a href="mailto:asnel.logistiek@gmail.com" class="block bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-asnel-orange transition group">
             <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block" data-i18n="contact_email">E-mail</span>
-            <span class="text-lg font-bold text-asnel-navy group-hover:text-asnel-orange transition block mt-0.5">info@asnel-logistiek.nl</span>
+            <span class="text-lg font-bold text-asnel-navy group-hover:text-asnel-orange transition block mt-0.5">asnel.logistiek@gmail.com</span>
           </a>
-
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block" data-i18n="contact_address">Adres</span>
-            <span class="text-lg font-bold text-asnel-navy block mt-0.5">[Straat + huisnummer]</span>
-            <span class="text-sm text-slate-600 block">[Postcode] Utrecht</span>
-          </div>
 
           <a href="https://wa.me/31622264979" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 p-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-2xl shadow-md transition">
             <span data-i18n="contact_whatsapp">WhatsApp Ons</span>
@@ -561,7 +544,7 @@
             <span data-i18n="faq_q2">Is mijn zending verzekerd?</span>
             <svg class="faq-icon w-5 h-5 text-slate-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
-          <div class="faq-answer hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-200/50 pt-3" data-i18n="faq_a2">Vervoer in Nederland gebeurt volgens de Algemene Vervoercondities (AVC 2002), vervoer naar het buitenland volgens het CMR-verdrag. Onze aansprakelijkheid is daarbij per kilogram beperkt. Vervoert u waardevolle goederen? Meld dit vooraf, dan bespreken wij een extra verzekering.</div>
+          <div class="faq-answer hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-200/50 pt-3" data-i18n="faq_a2">Alle transportdiensten worden uitgevoerd volgens de geldende vervoersregels en -voorwaarden. Wij behandelen uw zendingen met professionaliteit en zorg. Vervoert u waardevolle of bijzondere goederen? Neem dan vooraf contact met ons op om eventuele extra wensen of verzekeringsmogelijkheden te bespreken.</div>
         </div>
 
         <div class="faq-item bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
@@ -607,7 +590,7 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="text-xl sm:text-2xl font-bold text-asnel-navy tracking-tight mb-6" data-i18n="privacy_title">Privacyverklaring</h2>
       <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
-        <p data-i18n="privacy_p1">ASNEL Logistiek (Utrecht) is verantwoordelijk voor de verwerking van uw persoonsgegevens. Vragen? Mail naar info@asnel-logistiek.nl.</p>
+        <p data-i18n="privacy_p1">ASNEL-Logistiek (Utrecht) is verantwoordelijk voor de verwerking van uw persoonsgegevens. Vragen? Mail naar asnel.logistiek@gmail.com.</p>
         <p data-i18n="privacy_p2"><strong>Welke gegevens?</strong> Naam, bedrijfsnaam, telefoonnummer, e-mailadres, adressen en informatie over uw zending die u zelf aan ons geeft.</p>
         <p data-i18n="privacy_p3"><strong>Waarvoor?</strong> Om uw aanvraag te beantwoorden, de rit uit te voeren en te factureren. Wij verkopen uw gegevens nooit en delen ze alleen als dat nodig is voor de rit of wettelijk verplicht is.</p>
         <p data-i18n="privacy_p4"><strong>Hoe lang?</strong> Niet langer dan nodig. Facturen en de bijbehorende gegevens bewaren wij 7 jaar, omdat de belastingwet dat verplicht.</p>
@@ -627,31 +610,31 @@
 
         <div class="space-y-4">
           <div class="flex items-center gap-3">
-            <img src="./assets/images/logo.jpg" alt="ASNEL Logistiek logo" class="h-12 w-12 rounded-full border border-slate-700">
+            <img src="./assets/images/logo.jpg" alt="ASNEL-Logistiek logo" data-i18n-alt="alt_logo" class="h-12 w-12 rounded-full border border-slate-700">
             <span class="block text-xl font-extrabold tracking-tight text-white">
               ASNEL <span class="text-asnel-orange font-normal">LOGISTIEK</span>
             </span>
           </div>
-          <p class="text-sm text-slate-400 max-w-sm leading-relaxed">Moving Your Business Forward. Reliable. Flexible. On Time.</p>
+          <p class="text-sm text-slate-400 max-w-sm leading-relaxed" data-i18n="footer_slogan">Wij brengen uw bedrijf verder. Betrouwbaar. Flexibel. Op tijd.</p>
         </div>
 
         <!-- Legally required business details (fill in before going live) -->
         <div>
           <h5 class="text-white text-sm font-bold mb-4" data-i18n="footer_company">Bedrijfsgegevens</h5>
           <ul class="space-y-1.5 text-xs">
-            <li>ASNEL Logistiek</li>
-            <li>[Straat + huisnummer], [Postcode] Utrecht</li>
+            <li>ASNEL-Logistiek</li>
+            <li>Utrecht</li>
             <li class="dir-ltr">+31 6 2226 4979</li>
-            <li>info@asnel-logistiek.nl</li>
-            <li><span data-i18n="footer_kvk">KvK-nummer</span>: [invullen]</li>
-            <li><span data-i18n="footer_vat">Btw-nummer</span>: [invullen]</li>
+            <li>asnel.logistiek@gmail.com</li>
+            <li><span data-i18n="footer_kvk">KvK-nummer</span>: <span data-i18n="footer_tbd">volgt binnenkort</span></li>
+            <li><span data-i18n="footer_vat">Btw-nummer</span>: <span data-i18n="footer_tbd">volgt binnenkort</span></li>
           </ul>
         </div>
 
         <div>
           <h5 class="text-white text-sm font-bold mb-4" data-i18n="footer_legal">Voorwaarden</h5>
           <ul class="space-y-2 text-xs">
-            <li data-i18n="footer_terms">Op ons vervoer in Nederland zijn de AVC 2002 van toepassing, op internationaal vervoer het CMR-verdrag. Wij sturen de voorwaarden mee met de offerte.</li>
+            <li data-i18n="footer_terms">Voorwaarden en eventuele verzekering stemmen wij per opdracht met u af in de offerte.</li>
             <li><a href="#privacy" class="hover:text-asnel-orange transition underline" data-i18n="footer_privacy">Privacyverklaring</a></li>
           </ul>
         </div>
@@ -659,7 +642,8 @@
       </div>
 
       <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
-        <p data-i18n="footer_copyright">© 2026 ASNEL Logistiek. Alle rechten voorbehouden.</p>
+        <p data-i18n="footer_copyright">© 2026 ASNEL-Logistiek. Alle rechten voorbehouden.</p>
+        <p class="max-w-2xl sm:text-right leading-relaxed" data-i18n="footer_soft_launch">Soft launch: deze website is nog in opbouw. Alle informatie is indicatief en vrijblijvend; hieraan kunnen geen rechten worden ontleend. Alleen een schriftelijk door ons bevestigde offerte is bindend.</p>
       </div>
 
     </div>
@@ -671,7 +655,7 @@
   <div id="success-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4">
     <div class="bg-white rounded-3xl p-8 max-w-md w-full shadow-2xl text-center">
       <h3 class="text-xl font-bold text-asnel-navy tracking-tight" data-i18n="form_success_title">Bijna klaar</h3>
-      <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="form_success_msg">Uw e-mailprogramma is geopend met uw aanvraag. Verstuur de e-mail om de aanvraag af te ronden. Opent er niets? Mail naar info@asnel-logistiek.nl of bel ons.</p>
+      <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="form_success_msg">Uw e-mailprogramma is geopend met uw aanvraag. Verstuur de e-mail om de aanvraag af te ronden. Opent er niets? Mail naar asnel.logistiek@gmail.com of bel ons.</p>
       <button type="button" id="close-modal-btn" class="mt-6 w-full py-3.5 px-4 rounded-xl font-bold text-sm text-white bg-asnel-orange hover:bg-asnel-orange-hover shadow transition">
         <span data-i18n="btn_close">Sluiten</span>
       </button>
