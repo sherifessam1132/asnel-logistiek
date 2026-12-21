@@ -1,6 +1,6 @@
 # ASNEL-Logistiek - Website
 
-Eenvoudige website voor **ASNEL-Logistiek**, een koeriers- en transportbedrijf in Utrecht.
+Eenvoudige website voor **ASNEL-Logistiek**, een koeriers- en transportbedrijf voor bedrijven en particulieren in heel Nederland (België op aanvraag).
 
 ## Inhoud van de pagina
 
@@ -35,15 +35,18 @@ Open `index.html` in de browser, of start een lokale server:
 python3 -m http.server 8080
 ```
 
-## Verplicht invullen vóór livegang
+## Nog te bevestigen door de eigenaar
 
-Deze gegevens zijn wettelijk verplicht op een Nederlandse bedrijfswebsite en staan nu als `[...]` in `index.html`:
+De KvK- en btw-placeholders zijn van de site gehaald. Zodra de gegevens bekend zijn, horen ze weer in de footer (Bedrijfsgegevens):
 
-1. **KvK-nummer** (footer)
-2. **Btw-nummer** (footer)
-3. **Vestigingsadres** (contactblok en footer)
-4. **Telefoonnummer / WhatsApp**: `+31 6 2226 4979` (ook gebruikt in de `tel:`- en `wa.me/`-links).
-5. **E-mailadres**: controleer of `asnel.logistiek@gmail.com` werkt (ook in `REQUEST_EMAIL` in `app.js`). Het adres wordt niet als tekst getoond; bezoekers zien "Stuur een e-mail naar ASNEL-Logistiek", maar het staat wel in de `mailto:`-links.
+1. **KvK-nummer**: verplicht op de website zodra het bedrijf is ingeschreven (Handelsregisterwet).
+2. **Btw-nummer**: verplicht te vermelden voor ondernemers met een btw-id.
+3. **Vestigingsadres**: verwacht in de bedrijfsgegevens en als contactgegevens van de verwerkingsverantwoordelijke in de privacyverklaring (AVG art. 13).
+4. **Bewaartermijnen**: de privacyverklaring noemt alleen de fiscale bewaarplicht van 7 jaar voor facturen. Bevestig hoe lang e-mails, WhatsApp-berichten en sollicitaties worden bewaard.
+5. **Telefoonnummer / WhatsApp**: `+31 6 2226 4979` (in de `tel:`- en `wa.me/`-links).
+6. **E-mailadres**: `asnel.logistiek@gmail.com` (een gewoon Gmail-account, geen Google Workspace; ook `REQUEST_EMAIL` in `app.js`).
+
+Het offerteformulier stuurt niets naar een server: het opent het e-mailprogramma van de bezoeker. De site staat op GitHub Pages (HTTPS afgedwongen).
 
 Daarnaast aan te raden:
 
