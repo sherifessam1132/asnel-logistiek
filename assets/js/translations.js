@@ -218,7 +218,7 @@ const translations = {
     banner_desc: "We have just started and are building a loyal circle of satisfied customers. That is why every shipment gets our full attention.",
     banner_point_1: "Fast and reliable delivery across the Netherlands",
     banner_point_2: "Careful handling and delivery confirmation",
-    banner_point_3: "Professional and customer-friendly drivers",
+    banner_point_3: "Professional and customer-friendly crew",
 
     services_tag: "What We Do",
     services_title: "Our Services",
